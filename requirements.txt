@@ -1,0 +1,12 @@
+# Stage A (state model + baselines)
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+torch>=2.2          # experiments ran on torch 2.11 + CUDA 12.8 (RTX 5090)
+
+# Stage B (LLM policy alignment) — only needed for stage_b/*.py
+transformers>=4.43
+peft>=0.11
+trl>=0.9
+datasets>=2.19

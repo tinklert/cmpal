@@ -1,0 +1,28 @@
+# ---- data & artifacts (never commit proprietary logs or trained weights) ----
+data/
+data_*/
+synth_data/
+*.parquet
+*.npz
+*.pt
+*.ckpt
+*.safetensors
+adapter_model.*
+*_adapter/
+prefs*.jsonl
+dialog*.jsonl
+raw_csv/
+
+# ---- run outputs ----
+results_*/
+*.log
+interp_arr_*.npz
+*.png
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
